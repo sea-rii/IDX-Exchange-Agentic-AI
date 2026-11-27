@@ -16,6 +16,7 @@
     "market-stats/**/*.ts",
     "semantic-search/**/*.ts",
     "recommendations/**/*.ts",
-    "rag-assistant/**/*.ts"
+    "rag-assistant/**/*.ts",
+    "orchestrator/**/*.ts"
   ]
 }

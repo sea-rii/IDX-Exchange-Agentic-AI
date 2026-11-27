@@ -20,7 +20,7 @@ Do not use it to search for homes or to calculate fresh market numbers. Other sk
 ## How to run
 
 ```bash
-cd "/Users/saisirichittineni/projects /IDX-Exchange-Agentic-AI" && node rag-assistant/scripts/ask.ts '<the user question>'
+cd "/Users/saisirichittineni/Downloads/projects /IDX-Exchange-Agentic-AI" && node rag-assistant/scripts/ask.ts '<the user question>'
 ```
 
 - Keep the double quotes around the folder path. The folder name `projects ` ends with a space.
