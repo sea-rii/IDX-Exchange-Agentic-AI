@@ -1,3 +1,6 @@
+# Architecture
+
+```mermaid
 flowchart TD
   subgraph IN["Ways in"]
     WAPP["WhatsApp self-chat"]
@@ -32,3 +35,4 @@ flowchart TD
 
   GR["Guardrails: read-only SQL, 50 rows max,<br/>secrets redacted in logs, approval gate on every email"]
   GR -.- EA
+```
