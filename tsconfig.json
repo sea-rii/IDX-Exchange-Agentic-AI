@@ -17,6 +17,7 @@
     "semantic-search/**/*.ts",
     "recommendations/**/*.ts",
     "rag-assistant/**/*.ts",
-    "orchestrator/**/*.ts"
+    "orchestrator/**/*.ts",
+    "whatsapp-assistant/**/*.ts"
   ]
 }
