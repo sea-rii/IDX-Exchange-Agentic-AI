@@ -6,3 +6,4 @@ node_modules/
 .DS_Storenode_modules/
 conversational-search/sessions/
 data/embeddings/
+.DS_Store
