@@ -18,6 +18,7 @@
     "recommendations/**/*.ts",
     "rag-assistant/**/*.ts",
     "orchestrator/**/*.ts",
-    "whatsapp-assistant/**/*.ts"
+    "whatsapp-assistant/**/*.ts",
+    "email-agent/**/*.ts"
   ]
 }

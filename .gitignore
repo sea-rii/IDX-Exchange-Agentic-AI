@@ -7,3 +7,4 @@ node_modules/
 conversational-search/sessions/
 data/embeddings/
 .DS_Store
+email-agent/drafts/
