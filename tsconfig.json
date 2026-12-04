@@ -19,6 +19,8 @@
     "rag-assistant/**/*.ts",
     "orchestrator/**/*.ts",
     "whatsapp-assistant/**/*.ts",
-    "email-agent/**/*.ts"
+    "email-agent/**/*.ts",
+    "web-app/**/*.ts",
+    "docs/**/*.ts"
   ]
 }

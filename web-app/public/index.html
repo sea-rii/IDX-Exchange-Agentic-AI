@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IDX Assistant</title>
+  <link rel="icon" type="image/png" href="/logo.png">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="brand">
+        <img class="brand-mark" src="/logo.png" alt="IDX Exchange logo">
+        <div>
+          <div class="brand-name">IDX Exchange</div>
+          <div class="brand-sub">Multi-agent real estate assistant</div>
+        </div>
+      </div>
+
+      <button type="button" class="new-chat" id="new-chat">+ New chat</button>
+
+      <div class="side-section">
+        <div class="side-title">Demo flow</div>
+        <ol class="demo-list" id="demo-list"></ol>
+      </div>
+
+      <div class="side-section agents-section">
+        <div class="side-title">Agents</div>
+        <ul class="agent-legend">
+          <li><span class="dot a-search"></span>propertySearchAgent</li>
+          <li><span class="dot a-market"></span>marketStatsAgent</li>
+          <li><span class="dot a-recommend"></span>recommendationAgent</li>
+          <li><span class="dot a-rag"></span>ragAgent</li>
+          <li><span class="dot a-email"></span>emailAgent</li>
+        </ul>
+      </div>
+
+      <div class="side-footer">
+        <span class="lock">&#128274;</span>
+        Emails are only sent after you approve them.
+      </div>
+    </aside>
+
+    <main class="chat">
+      <header class="chat-header">
+        <div>
+          <h1>Chat</h1>
+          <p class="chat-sub">Active listings from <code>rets_property</code> &middot; sold comps from <code>california_sold</code></p>
+        </div>
+        <span class="status" id="status"><span class="status-dot"></span><span id="status-text">Checking&hellip;</span></span>
+      </header>
+
+      <section class="messages" id="messages" aria-live="polite">
+        <div class="empty" id="empty">
+          <h2>What are you looking for?</h2>
+          <p>Search homes, check market trends, find similar listings, look up MLS terms, or draft a client email.</p>
+          <div class="examples" id="examples"></div>
+        </div>
+      </section>
+
+      <form class="composer" id="composer">
+        <textarea id="input" rows="1" maxlength="1000" placeholder="Ask about homes, prices or MLS terms&hellip;" aria-label="Message"></textarea>
+        <button type="submit" id="send" aria-label="Send">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M3 11.5 20.5 3 14 21l-2.8-7.2L3 11.5Z" fill="currentColor"/></svg>
+        </button>
+      </form>
+      <div class="composer-hint">Enter to send &middot; Shift+Enter for a new line</div>
+    </main>
+  </div>
+</body>
+</html>
